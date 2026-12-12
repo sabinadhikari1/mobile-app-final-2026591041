@@ -1,4 +1,4 @@
-# SavoryTrail
+# Recipe App
 
 - **Student Name:** Adhikari Sabin
 - **Student ID:** 2026591041
