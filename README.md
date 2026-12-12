@@ -2,7 +2,7 @@
 
 - **Student Name:** Adhikari Sabin
 - **Student ID:** 2026591041
-- **App Name:** SavoryTrail
+- **App Name:** Recipe App
 - **Flutter Version:** Flutter 3.47.9 • channel stable
 
 ## How to Run the App
